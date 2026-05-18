@@ -4,9 +4,9 @@
 
 Replication of **"Learning to Reweight Examples for Robust Deep Learning"** (Ren et al., ICML 2018) on two UCI-style benchmark datasets, with comparison against three course baselines.
 
-📄 **Paper**: [arXiv:1803.09050](https://arxiv.org/abs/1803.09050)  
-🎬 **Video**: [Link to your 4-minute presentation]  
-📊 **Report**: `report/report.pdf`
+**Paper**: [arXiv:1803.09050](https://arxiv.org/abs/1803.09050)  
+**Video**: [Link to your 4-minute presentation]  
+**Report**: `report/report.pdf`
 
 ---
 
