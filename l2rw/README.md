@@ -1,11 +1,10 @@
 # Learning to Reweight Examples (L2RW) — Replication Study
 
-> Bonus Assignment | Course: Machine Learning | Roll No: [YOUR-ROLL-NO]
-
-Replication of **"Learning to Reweight Examples for Robust Deep Learning"** (Ren et al., ICML 2018) on two UCI-style benchmark datasets, with comparison against three course baselines.
+> Bonus Assignment | Course: DA5400 | Roll No: EE23B049
+Replication of **"Learning to Reweight Examples for Robust Deep Learning"** (Ren et al., ICML 2018) on two datasets, with comparison against three course baselines.
 
 **Paper**: [arXiv:1803.09050](https://arxiv.org/abs/1803.09050)  
-**Video**: [Link to your 4-minute presentation]  
+**Video**: https://youtu.be/xU3EYTdYbQw
 **Report**: `report/report.pdf`
 
 ---
@@ -24,7 +23,7 @@ l2rw/
 │   └── all_results.json     # Saved experiment results
 ├── figures/                 # All generated figures (PDF)
 ├── report/
-│   └── report.tex           # LaTeX report (NeurIPS 2026 format)
+│   └── report.tex           
 └── README.md
 ```
 
@@ -55,10 +54,6 @@ python3 run_experiments.py
 
 # Generate figures
 python3 visualize.py
-
-# Compile report (requires LaTeX)
-cd ../report
-pdflatex report.tex
 ```
 
 ---
