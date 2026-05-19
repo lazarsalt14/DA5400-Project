@@ -1,11 +1,11 @@
 # Learning to Reweight Examples (L2RW) — Replication Study
 
-> Bonus Assignment | Course: DA5400 | Roll No: EE23B049
+> Bonus Assignment | Course: DA5400 | Roll No: EE23B049\
 Replication of **"Learning to Reweight Examples for Robust Deep Learning"** (Ren et al., ICML 2018) on two datasets, with comparison against three course baselines.
 
-**Paper**: [arXiv:1803.09050](https://arxiv.org/abs/1803.09050)  
-**Video**: https://youtu.be/xU3EYTdYbQw
-**Report**: `report/report.pdf`
+**Paper**: [arXiv:1803.09050](https://arxiv.org/abs/1803.09050)\  
+**Video**: https://youtu.be/xU3EYTdYbQw\
+**Report**: `report/report.pdf`\
 
 ---
 
